@@ -1,0 +1,31 @@
+{
+  "name": "@digbijoylabs/ai-chokepoints-dataset",
+  "version": "1.0.0",
+  "description": "Open, source-cited dataset and HHI concentration analyzer mapping physical supply-chain bottlenecks in global AI infrastructure (EUV lithography, HBM, packaging, minerals, power grids, subsea cables). Companion research to The Sovereign Illusion by Victor Brooks.",
+  "type": "module",
+  "scripts": {
+    "analyze": "node src/analyze.mjs",
+    "test": "node --test tests/dataset.test.mjs"
+  },
+  "keywords": [
+    "ai-geopolitics",
+    "semiconductor-supply-chain",
+    "euv-lithography",
+    "hbm3e",
+    "critical-minerals",
+    "energy-grid",
+    "hhi-index",
+    "open-dataset",
+    "sovereign-ai"
+  ],
+  "author": "Victor Brooks — Digbijoy Labs Publications <contact@digbijoylabs.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/digbijoylabs/ai-chokepoints-dataset.git"
+  },
+  "homepage": "https://digbijoylabs.com/authors/victor-brooks/"
+}
