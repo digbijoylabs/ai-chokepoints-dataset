@@ -1,5 +1,8 @@
 # Global AI Infrastructure Chokepoints Dataset (v1.0)
 
+> [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/digbijoylabs/open-labs-and-notebooks/blob/main/notebooks/ai_chokepoints_hhi_simulator_kaggle_colab.ipynb) · **Free Companion Briefing:** [Download Global AI Chokepoints 2026 Briefing (v1.0.0 Release)](https://github.com/digbijoylabs/ai-chokepoints-dataset/releases/tag/v1.0.0)
+
+
 **Author:** Victor Brooks — Digbijoy Labs Publications (`contact@digbijoylabs.com`)  
 **Companion Monograph:** [*The Sovereign Illusion: AI, Geopolitics, and Power in an Interdependent World*](https://digbijoylabs.com/books/the-sovereign-illusion/) · [CERN Zenodo DOI `10.5281/zenodo.24100427`](https://doi.org/10.5281/zenodo.24100427) · [Interactive Simulator](https://digbijoylabs.github.io/the-sovereign-illusion/)  
 **License:** MIT (code) / CC-BY-4.0 (dataset CSV)
