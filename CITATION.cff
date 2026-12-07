@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this dataset or concentration analyzer in research, policy analysis, or journalism, please cite it using the metadata below."
+title: "Global AI Infrastructure Chokepoints Dataset (v1.0): Physical Concentration & Interdependence Across Lithography, Packaging, Memory, Minerals, and Power"
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-07"
+authors:
+  - family-names: "Brooks"
+    given-names: "Victor"
+    affiliation: "Digbijoy Labs Publications"
+contact:
+  - name: "Digbijoy Labs Publications"
+    email: "contact@digbijoylabs.com"
+    website: "https://digbijoylabs.com/authors/victor-brooks/"
+license: "MIT"
+repository-code: "https://github.com/digbijoylabs/ai-chokepoints-dataset"
+url: "https://digbijoylabs.com/books/the-sovereign-illusion/"
+keywords:
+  - artificial intelligence
+  - semiconductor supply chain
+  - EUV lithography
+  - high bandwidth memory
+  - critical minerals
+  - data center energy
+  - Herfindahl-Hirschman Index
+  - economic interdependence
+references:
+  - type: book
+    title: "The Sovereign Illusion: AI, Geopolitics, and Power in an Interdependent World"
+    authors:
+      - family-names: "Brooks"
+        given-names: "Victor"
+    publisher:
+      name: "Digbijoy Labs Publications"
+    year: 2026
+    doi: "10.5281/zenodo.24100427"
